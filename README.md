@@ -13,16 +13,6 @@ A pixel-art map of Manhattan with scenes from the Marvel films and series drawn 
 - Click the large title to open the [scene atlas](https://oscarcarrotluo.github.io/pixel-marvel/atlas.html), where you can search by film, series, character or place and jump back to the map. The atlas is in Chinese and contains spoilers.
 - The first visit downloads about 20 MB, which the browser then caches. Each new neighbourhood loads its own data when you reach it.
 
-## Run it on your computer
-
-The page needs a web server, so opening the file directly will not work. In this folder, run:
-
-```
-python -m http.server 8000
-```
-
-Then open <http://localhost:8000/>.
-
 ## Files
 
 | Path | Contents |
